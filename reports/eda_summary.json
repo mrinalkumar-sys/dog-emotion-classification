@@ -1,0 +1,24 @@
+{
+  "total_images": 3930,
+  "class_counts": {
+    "angry": 952,
+    "happy": 1000,
+    "relaxed": 1000,
+    "sad": 978
+  },
+  "split_counts": {
+    "train": 2751,
+    "test": 590,
+    "val": 589
+  },
+  "imbalance_ratio": 1.05,
+  "width_median": 384.0,
+  "height_median": 384.0,
+  "aspect_ratio_median": 1.0,
+  "mean_brightness": 110.63962130243239,
+  "rgb_channel_means_normalized": [
+    0.4736,
+    0.4407,
+    0.3874
+  ]
+}

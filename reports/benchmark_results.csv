@@ -1,0 +1,7 @@
+model,params,train_seconds,best_val_loss,val_accuracy,val_f1_macro,test_accuracy,test_f1_macro,test_precision_macro,test_recall_macro,ms_per_image,checkpoint
+efficientnet_b0,4015232,,,0.8251,0.8257,0.8186,0.819,0.8207,0.8184,22.045,D:\dog emotions\models\efficientnet_b0.pt
+resnet50,23520324,,,0.8014,0.8032,0.7966,0.799,0.8053,0.7965,21.695,D:\dog emotions\models\resnet50.pt
+vgg16,14848580,,,0.7861,0.786,0.778,0.7785,0.7811,0.778,10.471,D:\dog emotions\models\vgg16.pt
+densenet121,6960004,,,0.7708,0.7719,0.7644,0.7661,0.772,0.7642,10.074,D:\dog emotions\models\densenet121.pt
+mobilenet_v2,2231556,,,0.7589,0.7592,0.7661,0.7647,0.7697,0.7657,14.462,D:\dog emotions\models\mobilenet_v2.pt
+baseline_cnn,1207396,,1.05928,0.5382,0.5354,0.5203,0.5197,0.5308,0.5197,11.328,D:\dog emotions\models\baseline_cnn.pt

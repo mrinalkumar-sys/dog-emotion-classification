@@ -1,0 +1,35 @@
+{
+  "classes": [
+    "angry",
+    "happy",
+    "relaxed",
+    "sad"
+  ],
+  "feature_fusion": {
+    "model": "fused_efficientnet_resnet",
+    "params": 29229760,
+    "best_val_loss": 0.53135,
+    "val_accuracy": 0.8642,
+    "val_f1_macro": 0.8648,
+    "test_accuracy": 0.8475,
+    "test_f1_macro": 0.848,
+    "test_precision_macro": 0.8487,
+    "test_recall_macro": 0.8475,
+    "ms_per_image": 20.738,
+    "checkpoint": "D:\\dog emotions\\models\\fused_efficientnet_resnet.pt"
+  },
+  "soft_voting": {
+    "model": "soft_vote_resnet50_efficientnet_b0",
+    "resnet50_weight": 0.35,
+    "efficientnet_b0_weight": 0.65,
+    "resnet50_test_accuracy": 0.7966,
+    "efficientnet_b0_test_accuracy": 0.8186,
+    "test_accuracy": 0.839,
+    "test_f1_macro": 0.8401,
+    "test_precision_macro": 0.8436,
+    "test_recall_macro": 0.8389,
+    "errors_fixed_vs_resnet50": 47,
+    "errors_introduced_vs_resnet50": 22,
+    "ms_per_image": 9.138
+  }
+}

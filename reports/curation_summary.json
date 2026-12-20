@@ -1,0 +1,54 @@
+{
+  "raw_dir": "D:\\dog emotions\\data\\raw",
+  "raw_total": 4000,
+  "raw_class_counts": {
+    "angry": 1000,
+    "happy": 1000,
+    "relaxed": 1000,
+    "sad": 1000
+  },
+  "corrupt_removed": 0,
+  "after_corrupt_filter": 4000,
+  "tiny_removed": 0,
+  "min_image_size": 64,
+  "after_size_filter": 4000,
+  "exact_duplicates_removed": 4,
+  "cross_class_exact_duplicates": 0,
+  "after_exact_dedup": 3996,
+  "near_duplicates_removed": 66,
+  "cross_class_near_duplicates": 0,
+  "phash_threshold": 4,
+  "final_total": 3930,
+  "final_class_counts": {
+    "angry": 952,
+    "happy": 1000,
+    "relaxed": 1000,
+    "sad": 978
+  },
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_counts": {
+    "train": {
+      "angry": 666,
+      "happy": 700,
+      "relaxed": 700,
+      "sad": 685
+    },
+    "val": {
+      "angry": 143,
+      "happy": 150,
+      "relaxed": 150,
+      "sad": 146
+    },
+    "test": {
+      "angry": 143,
+      "happy": 150,
+      "relaxed": 150,
+      "sad": 147
+    }
+  },
+  "seed": 42
+}

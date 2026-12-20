@@ -1,0 +1,19 @@
+# Core Deep Learning (install CUDA build separately if needed, see README.md)
+torch>=2.3.0
+torchvision>=0.18.0
+
+# Data Analytics & Visualization
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Image Processing & Deduplication
+pillow>=10.3.0
+imagehash>=4.3.1
+opencv-python>=4.10.0
+
+# Utilities & Optional Demo
+tqdm>=4.66.0
+streamlit>=1.36.0

@@ -1,0 +1,28 @@
+# Virtual environment & local caches / temp files
+.venv/
+.cache/
+.tmp/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw, cleaned, and split datasets (large — keep out of git)
+data/
+
+# Trained model checkpoints & pretrained weights (large — keep out of git)
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+{
+  "model": "baseline_cnn",
+  "classes": [
+    "angry",
+    "happy",
+    "relaxed",
+    "sad"
+  ],
+  "params": 1207396,
+  "best_val_loss": 1.05928,
+  "val_accuracy": 0.5382,
+  "val_f1_macro": 0.5354,
+  "test_accuracy": 0.5203,
+  "test_f1_macro": 0.5197,
+  "test_precision_macro": 0.5308,
+  "test_recall_macro": 0.5197,
+  "ms_per_image": 11.328,
+  "checkpoint": "D:\\dog emotions\\models\\baseline_cnn.pt"
+}
