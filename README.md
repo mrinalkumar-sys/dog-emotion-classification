@@ -31,7 +31,7 @@ End-to-end computer vision and data analytics pipeline classifying dog expressio
 - **Label noise & framing outliers:** Inspecting top-confidence errors (`reports/error_gallery.png`) surfaced likely mislabeled samples (calm/panting dogs labeled `angry`) and wide outdoor frames where the dog occupies a small corner.
 - **Grad-CAM verification (`reports/gradcam/`):** Confirms predictions focus on facial cues (snout, mouth/tongue, eyes) rather than background clutter.
 
-## Resume-Ready Bullet Points (Verified from This Run)
+## Summary
 - Curated **3,930** dog emotion images across 4 classes (deduplicating 4 exact MD5 and 66 perceptual-hash near-duplicates), performed EDA, and built a tuned regularized PyTorch CNN baseline (**52.03% accuracy, 0.52 F1**).
 - Benchmarked **5 pretrained CNN backbones** (`ResNet50`, `EfficientNetB0`, `VGG16`, `MobileNetV2`, `DenseNet121`) via 2-phase transfer learning with AMP on a 4 GB GPU, with **`EfficientNetB0`** leading at **81.86% accuracy (0.82 F1)** and **`ResNet50`** at **79.66% accuracy (0.80 F1)**.
 - Engineered a **fused EfficientNetB0 + ResNet50** feature-concatenation model achieving **84.75% accuracy and 0.848 macro F1** (vs. **83.90%** validation-tuned soft voting), validated with confusion matrices, misclassification auditing, and **Grad-CAM** explainability plus an interactive **Streamlit** demo.
